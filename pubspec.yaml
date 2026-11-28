@@ -16,7 +16,7 @@ dependencies:
   parti_motoru:
     git:
       url: https://github.com/taktemurr-ops/parti-motoru
-      ref: 27715b54058491ab6e8462bb38e8414d8f2a001a
+      ref: 5bac201f23d7792b6412aa1cd4a078cfce413144
 
 dev_dependencies:
   flutter_test:
